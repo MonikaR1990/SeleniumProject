@@ -48,7 +48,7 @@ public class NoNextLink {
 		
 		//driver.quit();
 		
-		driver.findElement(By.name("start")).click();
+		
 	}
 	
 
