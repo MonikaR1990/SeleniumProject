@@ -34,6 +34,8 @@ public class Action_ContextClick
 		alt.accept();
 		
 		Thread.sleep(3000);
+
+		System.out.println("Action");
 		
 		
 	}
